@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazing Pakistan - Explore the Land of Beauty</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="#" class="logo">
+                <i class="fas fa-mountain"></i> Amazing Pakistan
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#cities">Cities</a></li>
+                <li><a href="#places">Famous Places</a></li>
+                <li><a href="#hotels-restaurants">Hotels & Restaurants</a></li>
+                <li><a href="#add-place">Add Place</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        
+        <div class="hero" id="home">
+            <h1>Discover the Beauty of Pakistan</h1>
+            <p>Explore breathtaking landscapes, rich cultural heritage, and warm hospitality in the heart of South Asia. From the mighty Himalayas to the golden beaches of Karachi, Pakistan offers unforgettable experiences.</p>
+            <div class="hero-btns">
+                <a href="#cities" class="btn">Explore Cities</a>
+                <a href="#hotels-restaurants" class="btn btn-secondary">Book Hotels</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number">12+</div>
+                    <div class="stat-label">Major Cities</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Famous Places</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Hotels & Restaurants</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">5M+</div>
+                    <div class="stat-label">Visitors Yearly</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cities Section -->
+    <section id="cities" class="cities-section">
+        <div class="container">
+            <h2>Famous Cities of Pakistan</h2>
+            <div class="cities-grid">
+                <!-- Cities will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Famous Places Section -->
+    <section id="places" class="places-section">
+        <div class="container">
+            <h2>Famous Tourist Places</h2>
+            <div class="places-tabs">
+                <button class="tab-btn active" data-filter="all">All Places</button>
+                <button class="tab-btn" data-filter="northern">Northern Areas</button>
+                <button class="tab-btn" data-filter="historical">Historical</button>
+                <button class="tab-btn" data-filter="religious">Religious</button>
+                <button class="tab-btn" data-filter="modern">Modern</button>
+            </div>
+            <div class="places-container">
+                <!-- Places will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotels & Restaurants Section -->
+    <section id="hotels-restaurants" class="hotels-restaurants-section">
+        <div class="container">
+            <h2>Hotels & Restaurants</h2>
+            <div class="hr-tabs">
+                <button class="hr-tab-btn active" data-type="hotels">Hotels</button>
+                <button class="hr-tab-btn" data-type="restaurants">Restaurants</button>
+            </div>
+            <div class="hr-container">
+                <!-- Hotels/Restaurants will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Add New Place Section -->
+    <section id="add-place" class="add-place-section">
+        <div class="container">
+            <h2>Add a New Place</h2>
+            <p class="text-center" style="color: rgba(255, 255, 255, 0.9); margin-bottom: 40px;">Help us expand our database by adding your favorite places in Pakistan</p>
+            
+            <div class="add-form">
+                <form id="placeForm">
+                    <div class="form-group">
+                        <label for="placeName">Place Name</label>
+                        <input type="text" id="placeName" class="form-control" placeholder="e.g., Badshahi Mosque" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="placeCity">City</label>
+                        <select id="placeCity" class="form-control" required>
+                            <option value="">Select a City</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="placeType">Place Type</label>
+                        <select id="placeType" class="form-control" required>
+                            <option value="">Select Type</option>
+                            <option value="historical">Historical</option>
+                            <option value="natural">Natural</option>
+                            <option value="religious">Religious</option>
+                            <option value="modern">Modern</option>
+                            <option value="cultural">Cultural</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="placeDescription">Description</label>
+                        <textarea id="placeDescription" class="form-control" rows="4" placeholder="Describe this place..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="placeImage">Image URL</label>
+                        <input type="url" id="placeImage" class="form-control" placeholder="https://example.com/image.jpg">
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;">Add Place</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2>Explore Pakistan Map</h2>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Interactive Pakistan Map</h3>
+                    <p>Click on any city to explore its attractions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="booking-modal">
+            <div class="modal-header">
+                <h3>Book Your Stay</h3>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="booking-summary" id="bookingSummary">
+                    <h4 id="hotelName">Hotel Name</h4>
+                    <p id="hotelLocation">Location: </p>
+                    <p id="hotelPrice">Price per night: </p>
+                </div>
+                
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="guestName">Full Name</label>
+                        <input type="text" id="guestName" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guestEmail">Email Address</label>
+                        <input type="email" id="guestEmail" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guestPhone">Phone Number</label>
+                        <input type="tel" id="guestPhone" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkin">Check-in Date</label>
+                        <input type="date" id="checkin" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkout">Check-out Date</label>
+                        <input type="date" id="checkout" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" class="form-control" required>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5+">5+ Guests</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;">Confirm Booking</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Amazing Pakistan</div>
+                    <p>Discover the incredible beauty, culture, and hospitality of Pakistan. We're dedicated to promoting tourism and helping travelers explore this amazing country.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#cities">Cities</a></li>
+                        <li><a href="#places">Famous Places</a></li>
+                        <li><a href="#hotels-restaurants">Hotels & Restaurants</a></li>
+                        <li><a href="#add-place">Add Place</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Islamabad, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                        <li><i class="fas fa-envelope"></i> info@amazingpakistan.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2023 Amazing Pakistan. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--secondary);"></i> for Pakistan
+            </div>
+        </div>
+    </footer>
+
+    <script src="file.js"> </script>
+</body>
+</html>
